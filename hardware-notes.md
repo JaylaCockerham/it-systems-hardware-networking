@@ -18,4 +18,4 @@ Replacement of Hard Drive: First, check compatibility by making sure your laptop
 Memory replacement/upgrade
 - I learned the basic steps of upgrading the memory/RAM in your laptop. First, clear your area and make sure you have the proper tools/equipment. The memory should be compatible with your laptop to ensure effectiveness. You must ground yourself to prevent damage to sensitive components. You can do this with anti-static mats/wrist straps or touch an unpainted, grounded metal object. Also, try not to wear heavy/thick clothing that can generate static electricity. Once those steps are done, unplug the computer from the outlet and unscrew the base. Remove the battery, then the memory module(s). Align the battery notches with the laptop notches. Confirm that the memory is secured. Next, place the battery in its designated spot and screw the base back on. Finally, turn on your computer and if necessary, enter your BIOS and accept the changes that might appear on your screen.
 
-- 
+  
